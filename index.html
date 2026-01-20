@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio site" />
+  <title>Rajeev Kumar Mahato | .NET Developer</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top progress bar -->
+  <div class="scrollbar" aria-hidden="true">
+    <div class="scrollbar__bar" id="scrollbarBar"></div>
+  </div>
+
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">Rajeev</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span class="nav__toggleLine"></span>
+        <span class="nav__toggleLine"></span>
+        <span class="nav__toggleLine"></span>
+      </button>
+
+      <div class="nav__links" id="navLinks">
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#skills">Skills</a>
+        <a class="nav__link" href="#experience">Experience</a>
+        <a class="nav__link" href="#projects">Projects</a>
+        <a class="nav__link" href="#contact">Contact</a>
+
+        <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="Toggle theme">
+          Theme
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__text">
+        <p class="pill">Senior Software Engineer (.NET)</p>
+        <h1>
+          Building reliable, scalable software
+          <span class="muted">with clean UI and strong backend fundamentals.</span>
+        </h1>
+
+        <p class="lead">
+          .NET Developer with <strong>7+ years</strong> experience across C#, ASP.NET (MVC/Core), SQL Server, EF,
+          JavaScript, and modern web UI.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="assets/CV_2026.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+
+        <div class="hero__meta">
+          <div class="metaCard">
+            <div class="metaCard__k">Email</div>
+            <div class="metaCard__v">
+              <a href="mailto:roaksey@gmail.com">roaksey@gmail.com</a>
+            </div>
+          </div>
+          <div class="metaCard">
+            <div class="metaCard__k">Phone</div>
+            <div class="metaCard__v">
+              <a href="tel:+9779828784012">+977-9828784012</a>
+            </div>
+          </div>
+          <div class="metaCard">
+            <div class="metaCard__k">Location</div>
+            <div class="metaCard__v">Nepal</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__photo">
+        <div class="photoCard">
+          <img src="assets/profile.jpg" alt="Profile photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section__head">
+        <h2>About</h2>
+        <p class="muted">
+          A quick summary of what I do and the kind of work I enjoy.
+        </p>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Summary</h3>
+          <p>
+            I specialize in designing, developing, and deploying robust software solutions using
+            <strong>C#, ASP.NET MVC/Core, SQL Server, Entity Framework</strong>, and frontend tech like
+            <strong>JavaScript, jQuery, HTML, CSS, Bootstrap, Angular</strong>.
+          </p>
+          <p>
+            I focus on scalable code, solving real user problems, mentoring, and shipping high-quality features
+            on time.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Highlights</h3>
+          <ul class="checklist">
+            <li>Lead cross-functional teams and deliver production-ready features</li>
+            <li>Backend + frontend experience on real-world systems</li>
+            <li>Strong testing mindset: functional, integration, regression</li>
+            <li>Performance improvements: API calls, server responses, error handling</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section__head">
+        <h2>Skills</h2>
+        <p class="muted">Core tools and technologies I use.</p>
+      </div>
+
+      <div class="grid grid--3" id="skillsGrid">
+        <!-- populated by script.js -->
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section container" id="experience">
+      <div class="section__head">
+        <h2>Experience</h2>
+        <p class="muted">Selected roles and impact.</p>
+      </div>
+
+      <div class="timeline" id="timeline">
+        <!-- populated by script.js -->
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section__head">
+        <h2>Projects</h2>
+        <p class="muted">Links you shared (you can add screenshots later).</p>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="card project">
+          <div class="project__top">
+            <h3>Xmart Point</h3>
+            <span class="tag">Web App</span>
+          </div>
+          <p class="muted">
+            Project link you shared. You can add a short description, tech stack, and screenshots here.
+          </p>
+          <div class="project__actions">
+            <a class="btn btn--primary" href="https://xmartpoint.com/" target="_blank" rel="noopener">Open</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="project__top">
+            <h3>IR-MIS (NIA)</h3>
+            <span class="tag">Portal</span>
+          </div>
+          <p class="muted">
+            Project link you shared. If it is login-protected, users will see the login page.
+          </p>
+          <div class="project__actions">
+            <a class="btn btn--primary" href="https://irmis.nia.gov.np/Core?ReturnUrl=%2F" target="_blank" rel="noopener">Open</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="section__head">
+        <h2>Contact</h2>
+        <p class="muted">Want to work together? Send a message.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Quick contact</h3>
+          <p class="muted">
+            Email is best. You can also use the form and it will open your mail app.
+          </p>
+          <div class="contactCards">
+            <a class="contactCard" href="mailto:roaksey@gmail.com">
+              <span class="contactCard__k">Email</span>
+              <span class="contactCard__v">roaksey@gmail.com</span>
+            </a>
+            <a class="contactCard" href="tel:+9779828784012">
+              <span class="contactCard__k">Phone</span>
+              <span class="contactCard__v">+977-9828784012</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="card form" id="contactForm">
+          <h3>Message</h3>
+
+          <label class="field">
+            <span>Name</span>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </label>
+
+          <label class="field">
+            <span>Email</span>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </label>
+
+          <label class="field">
+            <span>Message</span>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </label>
+
+          <button class="btn btn--primary" type="submit">Send</button>
+          <p class="tiny muted" id="formHint" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p class="tiny muted">© <span id="year"></span> Rajeev Kumar Mahato. Built with HTML/CSS/JS.</p>
+    <a class="tiny link" href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
